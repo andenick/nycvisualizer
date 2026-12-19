@@ -1,0 +1,188 @@
+# Recorded exemptions (Portable Paths Standard). Every match is a public name: the owner's name and
+# personal-site link (author-identity policy), the shared site kit's brand and file names, this
+# site's own public hostname, public sibling sites, a quoted public historical author, or an
+# unrelated string (a street or stop name, a package-lock hash fragment). Entries are per file;
+# a whole-file entry is used only where every flagged line in that file has the same public reason.
+
+[[allow]]
+path = "CHANGELOG.md"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy); the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "CITATION.cff"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy). Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "LICENSE"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy). Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "pipeline/analysis/renters/verify_renters.py"
+class = "private-name"
+reason = "Public names only: an unrelated string (a street or stop name, or a lock-file hash fragment). Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/README.md"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy); the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/backend/app/changes.py"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/index.html"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/package-lock.json"
+class = "private-name"
+reason = "Public names only: an unrelated string (a street or stop name, or a lock-file hash fragment). Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/public/_shared/?rcanum.css"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy); the shared site kit's brand, file names and public sibling sites, and this site's own public hostname; an unrelated string (a street or stop name, or a lock-file hash fragment). Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/public/_shared/ecosystem.json"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy); the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/public/_shared/favicon/favicon.svg"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/public/_shared/fonts/README.md"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/public/_shared/themes/nycvisualizer.css"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/public/llms.txt"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy). Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/chrome/ArkTriad.tsx"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/chrome/ReactChrome.tsx"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy); the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/chrome/ecosystem.json"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy); the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/components/ObsSubnav.tsx"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/components/SectionSubnav.tsx"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/content/kb_callouts.json"
+class = "private-name"
+pattern = "[J]ane [J]acobs|[R]obert [M]oses"
+reason = "Quoted public historical authors in the page callouts (a data-free content file; only the quoted names match)."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/index.css"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/pages/AboutPage.tsx"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy). Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/pages/ImmersiveMapPage.tsx"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy); the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/pages/WorkstationPage.tsx"
+class = "private-name"
+reason = "Public names only: the owner's name and personal-site link (author-identity policy); the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/src/styles/corridor.css"
+class = "private-name"
+reason = "Public names only: the shared site kit's brand, file names and public sibling sites, and this site's own public hostname. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site/frontend/public/layers/sai_stops.min.geojson"
+class = "private-name"
+reason = "Generated map layer (not edited): bus stop and street names that match by accident, plus a public name. The file is over the checker's size cap, so this entry records the triage verdict for readers of the file list."
+owner = "repository-maintainer"
+review_by = 2027-06-30

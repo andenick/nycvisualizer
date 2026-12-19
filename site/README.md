@@ -157,6 +157,6 @@ host and is **not** no-CDN compliant — never ship it as the default.
 Follows the Arcanum Site Kit chrome ("heterodata-LEVEL" standards) with the standalone
 footer (single "Built by Nick Anderson — nickanderson.us" line, no ecosystem switcher /
 dual anchors — de-federated 2026-07-24), and the draft
-`ARKMAP_STANDARD.md` (Carson DNA): self-hosted basemap, legend + attribution, per-layer
+`ARKMAP_STANDARD.md` (site-kit standard): self-hosted basemap, legend + attribution, per-layer
 vintage, honest realtime "as of" stamp, and the D-4 geospatial download carve-out
 (GeoJSON + GeoParquet for geometry; CSV/XLSX/Parquet for tabular).

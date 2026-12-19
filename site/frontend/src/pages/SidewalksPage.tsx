@@ -131,7 +131,7 @@ export default function SidewalksPage() {
       </section>
 
       {/* W5 (2026-07-24): a <h2>Downloads</h2> + DownloadRow used to sit HERE, on a
-          map page, along with the literal internal string "(Carson DNA D-4)". Both are
+          map page, along with a literal internal standard reference. Both are
           gone: the sidewalk and stop-access files are in the Data tab with every other
           download, and this page is a map again. One quiet line points there. */}
       <p className="nyc-smallprint">

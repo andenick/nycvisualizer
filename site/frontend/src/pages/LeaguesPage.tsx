@@ -21,7 +21,7 @@ import ObsSubnav from "../components/ObsSubnav";
 
 const href = (routeId: string) => `/observatory/${encodeURIComponent(routeId)}`;
 
-// Client-side CSV export so every league table is downloadable (Carson
+// Client-side CSV export so every league table is downloadable (site-kit standards
 // DOWNLOAD_AND_FORMATS / TABLE_RENDERING — every data table gets a CSV).
 function toCsv(headers: string[], rows: (string | number | null | undefined)[][]): string {
   const esc = (v: string | number | null | undefined) => {

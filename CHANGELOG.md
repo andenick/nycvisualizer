@@ -474,7 +474,7 @@ Moved, not deleted. `/data` is one click from primary nav and now opens with the
 - Landing `ArkTriad` → **`/data`**, directly under the title, above the fold.
 - The **second** `ArkTriad` on `/about` → deleted (one site, one hero triad).
 - `<h2>Downloads</h2>` + `DownloadRow` on the **map page** `/sidewalks` → `/data`; the literal
-  internal string **"(Carson DNA D-4)"** that was shipping to visitors → deleted (also on
+  internal standard reference that was shipping to visitors → deleted (also on
   `/data`, along with the workstream codes **"(S4 …)"** and **"(S7)"**).
 - "JSON feed" + "RSS" on `/observatory/changes` were **above the fold**, before the reader had
   seen a single change → moved into a fold at the foot. RSS stays a link; the JSON feed is

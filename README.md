@@ -30,6 +30,19 @@ without rebuilding the whole pipeline.
 
 ---
 
+## Setup
+
+Everything below runs from the folder you cloned.
+
+1. Install the dependencies: `pip install -r site/backend/requirements.txt` (Python) and, for the
+   frontend, `npm ci` inside `site/frontend/`.
+2. Create your settings file: copy `.env.example` to `.env` and fill in the keys you need (see
+   "API keys" below). The optional path variables (`NYCV_PIPELINE_ROOT`, `NYCV_ARCHIVE_ROOT`,
+   `NYCV_OUTPUTS_ROOT`) default to folders inside the repository; `paths.py` lists the defaults.
+3. Check the setup: `python scripts/check_setup.py` prints `OK` or `MISSING <name>: <how to fix>`
+   for each variable and exits 1 only if a required one is missing. No downloaded data is needed
+   to run the site against the shipped map layers.
+
 ## Quickstart
 
 ### 1. The site (frontend + backend)

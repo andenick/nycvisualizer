@@ -48,7 +48,7 @@ function sbsSiblingBases(): Promise<Set<string>> {
 }
 
 // MTA alert descriptions arrive with literal HTML; render as clean plain text
-// (Carson CONTENT_RENDERING: never ship literal markup). Block tags → line breaks.
+// (site-kit CONTENT_RENDERING: never ship literal markup). Block tags → line breaks.
 const stripHtml = (s: string) =>
   s
     .replace(/<\/p>|<br\s*\/?>/gi, "\n")

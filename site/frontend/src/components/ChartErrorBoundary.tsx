@@ -1,6 +1,6 @@
 // A small error boundary so a single chart/canvas fault (e.g. a transient
 // 0-sized layout tick in the Marey canvas) degrades to an inline notice instead
-// of unmounting the whole page. Carson D5 — no render race may blank a route.
+// of unmounting the whole page. Site-kit D5 — no render race may blank a route.
 import { Component, type ErrorInfo, type ReactNode } from "react";
 
 interface Props {

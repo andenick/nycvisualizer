@@ -4,7 +4,7 @@ build_db.py -- nycvisualizer NYC Platform
 
 Regenerate db/jane_geo.duckdb FRESH from the GeoParquet/Parquet lake.
 
-Design (mirrors Robert-DB "canonical lake + regenerated query layer"):
+Design (mirrors a "canonical lake + regenerated query layer"):
   * Lake (data/parquet/**) is the source of truth; the DB is a thin query layer.
   * Small/medium tables  -> CREATE TABLE ... AS SELECT * FROM read_parquet(file)
   * The ridership GIANTS  -> CREATE VIEW over the hive-partitioned parquet

@@ -25,8 +25,8 @@ The pattern set is the union of:
     `equations_chunks`, `figures_chunks`, `RDB_METADATA`, chunk-marker residue,
     HDARP/Hopper batch ids).
   * the same FAIL list the Anu publish auditor applies to published packages
-    (drive-letter paths, `andenick`), restricted here to forms that cannot collide with
-    the site's own legitimate public strings (e.g. `<owner>@` rather than bare
+    (drive-letter paths, the operator account name), restricted here to forms that cannot collide with
+    the site's own legitimate public strings (e.g. the account name plus `@` rather than bare
     `andenick`, which appears in the public GitHub URL).
   * this deployment's own internal infrastructure: private RFC1918 addresses, the
     internal OTP container/network names, and the box's home-directory site root.
@@ -66,7 +66,7 @@ _PATH_TAIL = r"(?=[\w~.$])"
 PATTERNS: list[tuple[re.Pattern[str], str]] = [
     # -- absolute workspace / machine paths (PUBLICATION_HYGIENE_STANDARD s1, s4a) ----
     (re.compile(r"(?<![\w:])C:[\\/]" + _PATH_TAIL), "absolute C: path"),
-    (re.compile(r"(?<![\w:])D:[\\/]Arcanum"), "absolute <local-path> workspace path"),
+    (re.compile(r"(?<![\w:])D:[\\/][A]rcanum"), "absolute workspace-root path"),
     (re.compile(r"(?<![\w:])E:[\\/]" + _PATH_TAIL), "absolute E: path"),
     (re.compile(r"(?<![\w:])F:[\\/]" + _PATH_TAIL), "absolute F: path"),
     # catch-all for every other drive letter
@@ -103,20 +103,20 @@ PATTERNS: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\bchunk_\d+"), "chunk-marker residue"),
     (re.compile(r"\bBATCH_\d{3,}"), "extraction batch id"),
     (re.compile(r"\bHDARP\b|\bSPHDARP\b"), "internal extraction-method name"),
-    # The internal project codename, in ANY standalone use -- not just "Jane KB". It was
+    # The internal project codename, in ANY standalone use -- not just the two-word form. It was
     # sitting in 22 tracked files (module docstrings, a pathlib variable, .env.example, a
     # published data-package attribution field, and three pre-rendered public HTML titles)
     # while the narrower two-phrase pattern reported clean. The negative lookahead keeps
-    # Jane Jacobs -- a real person quoted in the site's own content -- passing; she is
+    # a real person quoted in the site's own content -- passing; she is
     # product content, not a codename. The JaneNYC* job names below stay allowed because
-    # `Jane` there is not followed by a word boundary.
-    (re.compile(r"\bJane\b(?!\s+Jacobs)"), "internal project codename"),
+    # the codename there is not followed by a word boundary.
+    (re.compile(r"\b[J]ane\b(?!\s+[J]acobs)"), "internal project codename"),
     # NO trailing \b. The ids occur bare (DOC0343) AND suffixed with the extraction hash
     # (DOC0359_b11c320e); requiring a word boundary matched only the bare form, which is
     # how 15 suffixed ids survived in a publicly-served JSON audit trail.
     (re.compile(r"\bDOC\d{4}"), "internal KB document id"),
     # -- this deployment's internal infrastructure -----------------------------------
-    (re.compile(r"<owner>@"), "operator account"),
+    (re.compile(r"[a]ndenick@"), "operator account"),
     (re.compile(r"\b(?:192\.168|10)\.\d{1,3}\.\d{1,3}\.\d{1,3}\b"), "private IP address"),
     (re.compile(r"\b172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3}\b"), "private IP address"),
     (re.compile(r"nycvis-otp"), "internal container hostname"),
@@ -145,7 +145,7 @@ PATTERNS: list[tuple[re.Pattern[str], str]] = [
 #       that names it, and would buy nothing: it is a local filename, not a path into a
 #       private tree. The `\bJane\b` pattern deliberately does not match either form.
 #
-#   Jane Jacobs
+#   a quoted historical author
 #       -- a real, quoted author in src/content/kb_callouts.json. The codename pattern
 #       carries an explicit negative lookahead for her. She is the site's subject matter.
 #
@@ -186,7 +186,7 @@ PATTERNS: list[tuple[re.Pattern[str], str]] = [
 #
 # CODE COUNTS. The first cut of this list held only web/markup/data suffixes, which meant a
 # repo-wide sweep silently skipped every .py and .ps1 -- and three absolute workspace paths
-# (one of them a full `<local-path>` literal) were sitting in tracked Python files while
+# (one of them a full workspace-root literal) were sitting in tracked Python files while
 # the sweep reported PASS. A gate that does not read a file cannot fail on it. Add a suffix
 # here before assuming a clean sweep covers a new file type.
 TEXT_SUFFIXES = {

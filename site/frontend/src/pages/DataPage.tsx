@@ -121,7 +121,7 @@ export default function DataPage() {
 
         <h2>Analysis downloads</h2>
         {/* W5/W7: the internal workstream codes "(S4 …)" and "(S7)" and the internal
-            standard reference "(Carson DNA D-4)" were shipping to visitors here. They
+            standard reference were shipping to visitors here. They
             name nothing a visitor can look up. Removed; the format rule itself stays,
             stated plainly. */}
         <p className="nyc-note">
